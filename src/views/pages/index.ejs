@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="retro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>File Sharing</title>
+    <link rel="stylesheet" href="/css/output.css" />
+    <!-- <link rel="stylesheet" href="/css/index.css" /> -->
+  </head>
+  <body>
+    <header><%-include("../partials/navbar.ejs")%></header>
+    <main class="flex justify-center items-center mt-6">
+     <div class="flex items-center justify-center">
+         <div class="grid sm:grid-cols-3 gap-5">
+        <%-include("../partials/linkCard.ejs",{title:"File sharing",text:"Share you files, to you selected devices.",btName:"Go",link:"/api/v1/send-files"})%>
+        <%-include("../partials/linkCard.ejs",{title:"File Compressing",text:"Reduce file sizes.",btName:"Go",link:"/api/v1/file-compress"})%>
+        <%-include("../partials/linkCard.ejs",{title:"File converting",text:"Convert your file to PDF, JPG ...",btName:"Go",link:"/api/v1/file-converter"})%>
+      </div>
+     </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

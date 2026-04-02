@@ -1,0 +1,52 @@
+{
+  "name": "file-sharing",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./src/server.js",
+    "desktop": "electron .",
+    "start": "electron-forge start",
+    "build:css": "npx @tailwindcss/cli -i ./src/public/css/input.css -o ./src/public/css/output.css --watch",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "config": {
+    "forge": "./forge.config.cjs"
+  },
+  "keywords": [],
+  "author": "Abdullah Khan",
+  "license": "ISC",
+  "description": "File sharing utility for the office",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "connect": "^3.7.0",
+    "cors": "^2.8.6",
+    "ejs": "^5.0.1",
+    "electron-squirrel-startup": "^1.0.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "flash": "^1.1.0",
+    "ip": "^2.0.1",
+    "multer": "^2.1.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.1",
+    "@electron-forge/maker-deb": "^7.11.1",
+    "@electron-forge/maker-rpm": "^7.11.1",
+    "@electron-forge/maker-squirrel": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.11.1",
+    "@electron-forge/plugin-fuses": "^7.11.1",
+    "@electron/fuses": "^1.8.0",
+    "autoprefixer": "^10.4.27",
+    "daisyui": "^5.5.19",
+    "electron": "^41.1.0",
+    "node-gyp": "^12.2.0",
+    "nodemon": "^3.1.14",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.2"
+  }
+}

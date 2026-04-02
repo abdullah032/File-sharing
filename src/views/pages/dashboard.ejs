@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%-include("../partials/head.ejs")%>
+  <body>
+    <header><%-include("../partials/navbar.ejs")%></header>
+    <div class="grid grid-cols-1 min-h-screen">
+      <main class="">
+        <div class="min-w-full min-h-full flex justify-center items-center">
+          <img src="<%=qr%>" alt="Qr code" class="min-w-90 min-h-90" />
+        </div>
+      </main>
+    </div>
+    <footer></footer>
+  </body>
+</html>
